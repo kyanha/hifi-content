@@ -2,8 +2,8 @@
   "author": "Thijs Wenker <thoys@highfidelity.io>",
   "description": "Group teleporter API for High Fidelity",
   "dependencies": {
-    "body-parser": "^1.18.2",
-    "express": "^4.16.2",
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0",
     "request": "^2.83.0",
     "request-promise": "^4.2.2",
     "request-promise-native": "^1.0.5",
@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "serverless-dynamodb-local": "^0.2.27",
-    "serverless-offline": "^3.18.0",
+    "serverless-offline": "^14.4.0",
     "aws-sdk": "^2.200.0"
   },
   "license": "SEE LICENSE IN index.js"
