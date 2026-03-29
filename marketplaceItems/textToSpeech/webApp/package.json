@@ -7,9 +7,9 @@
     "license": "Apache 2.0",
     "repository": "github:highfidelity/hifi-content",
     "dependencies": {
-        "@google-cloud/text-to-speech": "^0.5.1",
-        "@google-cloud/translate": "^3.0.1",
+        "@google-cloud/text-to-speech": "^6.4.0",
+        "@google-cloud/translate": "^9.3.0",
         "body-parser": "^1.18.3",
-        "express": "^4.16.4"
+        "express": "^4.22.1"
     }
 }
